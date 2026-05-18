@@ -1,0 +1,125 @@
+{
+  "lastRunAt": "2026-05-18T06:14:01.806Z",
+  "pendingChanges": {
+    "change-traceSupport-223-https://lb.drpc.org/ogrpc?network=bsquared&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 223,
+      "provider": "https://lb.drpc.org/ogrpc?network=bsquared&dkey={API_KEY}",
+      "from": "trace_transaction",
+      "to": null,
+      "consecutiveRuns": 10,
+      "firstSeenAt": "2026-05-14T16:12:39.425Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-314-https://lb.drpc.org/ogrpc?network=filecoin&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 314,
+      "provider": "https://lb.drpc.org/ogrpc?network=filecoin&dkey={API_KEY}",
+      "from": "trace_transaction",
+      "to": null,
+      "consecutiveRuns": 10,
+      "firstSeenAt": "2026-05-14T16:12:39.425Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-1001-https://lb.drpc.org/ogrpc?network=klaytn-baobab&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 1001,
+      "provider": "https://lb.drpc.org/ogrpc?network=klaytn-baobab&dkey={API_KEY}",
+      "from": "debug_traceTransaction",
+      "to": null,
+      "consecutiveRuns": 9,
+      "firstSeenAt": "2026-05-15T05:56:02.691Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "remove-chain-9001": {
+      "type": "remove-chain",
+      "chainId": 9001,
+      "consecutiveRuns": 8,
+      "firstSeenAt": "2026-05-15T13:13:45.917Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "remove-chain-1313161555": {
+      "type": "remove-chain",
+      "chainId": 1313161555,
+      "consecutiveRuns": 8,
+      "firstSeenAt": "2026-05-15T13:13:45.917Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-37111-https://lb.drpc.org/ogrpc?network=lens-testnet&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 37111,
+      "provider": "https://lb.drpc.org/ogrpc?network=lens-testnet&dkey={API_KEY}",
+      "from": "debug_traceTransaction",
+      "to": null,
+      "consecutiveRuns": 6,
+      "firstSeenAt": "2026-05-15T16:04:45.421Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-543210-https://lb.drpc.org/ogrpc?network=zero&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 543210,
+      "provider": "https://lb.drpc.org/ogrpc?network=zero&dkey={API_KEY}",
+      "from": "debug_traceTransaction",
+      "to": null,
+      "consecutiveRuns": 6,
+      "firstSeenAt": "2026-05-15T16:04:45.421Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "remove-rpc-737373-https://lb.drpc.org/ogrpc?network=katana-testnet&dkey={API_KEY}": {
+      "type": "remove-rpc",
+      "chainId": 737373,
+      "provider": "https://lb.drpc.org/ogrpc?network=katana-testnet&dkey={API_KEY}",
+      "consecutiveRuns": 5,
+      "firstSeenAt": "2026-05-16T05:28:29.110Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "remove-discoveredBy-737373-drpc": {
+      "type": "remove-discoveredBy",
+      "chainId": 737373,
+      "key": "drpc",
+      "consecutiveRuns": 5,
+      "firstSeenAt": "2026-05-16T05:28:29.110Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-314159-https://lb.drpc.org/ogrpc?network=filecoin-calibration&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 314159,
+      "provider": "https://lb.drpc.org/ogrpc?network=filecoin-calibration&dkey={API_KEY}",
+      "from": "trace_transaction",
+      "to": null,
+      "consecutiveRuns": 2,
+      "firstSeenAt": "2026-05-17T14:56:48.859Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-169-https://lb.drpc.org/ogrpc?network=manta-pacific&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 169,
+      "provider": "https://lb.drpc.org/ogrpc?network=manta-pacific&dkey={API_KEY}",
+      "from": "debug_traceTransaction",
+      "to": null,
+      "consecutiveRuns": 1,
+      "firstSeenAt": "2026-05-18T06:14:01.806Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-13371-https://lb.drpc.org/ogrpc?network=immutable-zkevm&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 13371,
+      "provider": "https://lb.drpc.org/ogrpc?network=immutable-zkevm&dkey={API_KEY}",
+      "from": "debug_traceTransaction",
+      "to": null,
+      "consecutiveRuns": 1,
+      "firstSeenAt": "2026-05-18T06:14:01.806Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    },
+    "change-traceSupport-168587773-https://lb.drpc.org/ogrpc?network=blast-sepolia&dkey={API_KEY}": {
+      "type": "change-traceSupport",
+      "chainId": 168587773,
+      "provider": "https://lb.drpc.org/ogrpc?network=blast-sepolia&dkey={API_KEY}",
+      "from": "debug_traceTransaction",
+      "to": null,
+      "consecutiveRuns": 1,
+      "firstSeenAt": "2026-05-18T06:14:01.806Z",
+      "lastSeenAt": "2026-05-18T06:14:01.806Z"
+    }
+  }
+}
